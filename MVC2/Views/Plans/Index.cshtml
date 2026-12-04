@@ -1,5 +1,5 @@
 ﻿@using GymManagementSystem.Entities
-@model IEnumerable<Plan>
+@model IEnumerable<PlanViewModel>
 
 @{
     ViewData["Title"] = "Plans";
@@ -63,7 +63,7 @@
                                     <span class="badge-r @(plan.IsActive ? "badge-ok" : "badge-mute")">@(plan.IsActive ? "Active" : "Inactive")</span>
                                 </div>
                                 <div class="plan-price">@plan.Price.ToString("N0")<small>EGP</small></div>
-                                <div class="plan-meta"><i class="bi bi-calendar-range"></i> @plan.DurationDays days</div>
+                                <div class="plan-meta"><i class="bi bi-calendar-range"></i> @plan.DurationInDays days</div>
                                 <p class="plan-desc">@plan.Description</p>
                                 <div class="card-foot">
                                         @if (plan.IsActive)
